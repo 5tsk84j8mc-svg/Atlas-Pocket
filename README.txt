@@ -1,13 +1,9 @@
-ATLAS POCKET - PRIVATE PROTOTYPE
+Atlas Pocket V2 - upload these four files to the ROOT of your existing Atlas-Pocket GitHub repository, replacing the four V1 files. Do not upload the ZIP itself.
 
-1. Create an Azure Maps account in the Azure portal.
-2. Serve these files using HTTPS (for iPhone geolocation and PWA installation). For local computer testing, localhost works.
-3. Open index.html through the hosted URL, enter your Azure Maps subscription key, and tap Connect.
-4. On iPhone Safari: Share > Add to Home Screen.
+V2: compact map UI, collapsible options, floating location/layers/home buttons, road/satellite/night, local favourites. No place search or routing yet.
 
-SECURITY: This is for PRIVATE TESTING ONLY. Browser-based shared key authentication exposes the key in network traffic. Do not publish with your key or share a live keyed deployment. For public or long-term deployment, use a secure server-side token endpoint with Microsoft Entra or SAS and appropriate access restrictions. Set Azure cost alerts and usage limits.
+The Azure Maps key is NOT embedded or persisted. Enter it again on page reload. For private testing only: shared key authentication in a browser exposes the key to network inspection. Use a server-issued short-lived token for a production deployment. Never commit a key. Set Azure cost alerts.
 
-This first version has road/satellite/night styles, location and local favourites. No search, routing or offline map tiles yet. The service worker caches only the app shell, not Azure map data.
+After committing, GitHub Pages rebuilds automatically. Refresh the deployed page. If old controls remain, clear site data/cache or reopen in a fresh Safari tab.
 
-Microsoft docs: https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-map-control
-https://learn.microsoft.com/en-us/azure/azure-maps/authentication-best-practices
+Azure Maps SDK: https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-map-control
