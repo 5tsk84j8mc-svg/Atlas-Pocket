@@ -1,0 +1,9 @@
+{
+  "name": "Atlas Pocket - Azure Maps",
+  "short_name": "Atlas Pocket",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1728",
+  "theme_color": "#0b1728",
+  "description": "Personal Azure Maps exploration PWA"
+}
